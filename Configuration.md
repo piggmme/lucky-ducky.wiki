@@ -15,5 +15,7 @@ npm create svelte@latest .
 
 ## SCSS
 
-https://blog.hao.dev/how-to-add-scss-or-sass-to-sveltekit
+```
+npm i -D sass
+```
 
