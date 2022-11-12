@@ -21,9 +21,19 @@ npm i -D sass
 
 ## Git flow
 
+### 설치 및 초기 설정
+
 ```
 brew install git-flow-avh
 git flow init
+```
+
+### 브랜치 네이밍
+
+- 케밥케이스 사용
+- 예시
+```
+feature/{페이지}-{기능}
 ```
 
 ## Convention
@@ -71,3 +81,19 @@ https://docs.github.com/en/communities/using-templates-to-encourage-useful-issue
 
 ## Directory Architecture
 
+```
+├── components
+│   ├── parts # 공통 컴포넌트
+│   ├── layout # 공통 레이아웃
+│   ├── feature # 기능별 컴포넌트 폴더
+│   └── ... another components
+└── utils
+```
+
+## VSC Extension
+
+- Git lens
+- Git Graph
+- Svelte for VS Code
+- Material Icon Theme
+- SCSS Formatter
