@@ -6,7 +6,7 @@ npm create svelte@latest .
 ✔ Where should we create your project?
   (leave blank to use current directory) … 
 ✔ Directory not empty. Continue? … yes
-✔ Which Svelte app template? › SvelteKit demo app
+✔ Which Svelte app template? › Skeleton project
 ✔ Add type checking with TypeScript? › Yes, using TypeScript syntax
 ✔ Add ESLint for code linting? … No / Yes
 ✔ Add Prettier for code formatting? … No / Yes
