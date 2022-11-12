@@ -12,3 +12,8 @@ npm create svelte@latest .
 ✔ Add Prettier for code formatting? … No / Yes
 ✔ Add Playwright for browser testing? … No / Yes
 ```
+
+## SCSS
+
+https://blog.hao.dev/how-to-add-scss-or-sass-to-sveltekit
+
