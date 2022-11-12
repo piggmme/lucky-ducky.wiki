@@ -19,3 +19,36 @@ npm create svelte@latest .
 npm i -D sass
 ```
 
+## Git flow
+
+```
+brew install git-flow-avh
+git flow init
+```
+
+## Convention
+
+### Commit
+
+- commit 메시지 예시
+```
+feat: 기능 추가 제목 #{n}
+
+- 1번 기능 
+- 2번 기능
+```
+
+- commit 메시지 타입
+```
+feat - 기능 추가
+conf - 환경 설정
+docs - 문서 작성
+style - 코드 포멧팅
+fix - 버그 수정
+refactor - 리팩토링
+build - 빌드
+perf - 성능 개선
+chore - 기타
+```
+
+## 
