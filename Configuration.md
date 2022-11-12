@@ -53,6 +53,18 @@ chore - 기타
 
 ## PR 템플릿
 
-```
+https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository
 
-``
+```
+## 개요
+
+
+## 작업 사항
+
+
+## 주의 사항
+
+
+## 기타
+
+```
