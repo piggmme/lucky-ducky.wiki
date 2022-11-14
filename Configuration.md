@@ -36,6 +36,20 @@ git flow init
 feature/{페이지}-{기능}
 ```
 
+## 절대 경로 설정
+
+```js
+const config = {
+  // ...
+  kit: {
+    // ...
+    alias: {
+      '@': path.resolve('./src')
+    }
+  }
+};
+```
+
 ## Convention
 
 ### Commit
@@ -95,3 +109,4 @@ chore - 기타
 - Svelte for VS Code
 - Material Icon Theme
 - SCSS Formatter
+
