@@ -110,3 +110,16 @@ chore - 기타
 - Material Icon Theme
 - SCSS Formatter
 
+## Deploy
+
+- 참고 : https://tobegood.tistory.com/entry/Vercel%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0-feat-react
+
+1. [vercel](https://vercel.com/new) 로그인
+
+2. Import Git Repository - 배포하고 싶은 레포 연결하기
+
+3. root directory 는 src 파일이 있는 상위 폴더로 선택하기
+
+4. Build and Output Settings - Build command 를 `npm run build` 로 설정
+
+5. 앞으로 Main 브랜치에 머지하면 자동으로 vercel이 배포
